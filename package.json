@@ -51,7 +51,7 @@
     "markdownlint-rule-helpers": "^0.30.0",
     "markdownlint-rule-no-shortcut-ref-link": "^0.4.0",
     "markdownlint": "^0.40.0",
-    "npm-check-updates": "^19.4.1",
+    "npm-check-updates": "^23.1.0",
     "prettier": "3.8.1"
   }
 }
